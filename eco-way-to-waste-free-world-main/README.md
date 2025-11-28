@@ -1,4 +1,4 @@
-# TEAM AGRISAGE (C-163)
+# eco way to a waste free world
 
 Inefficient urban waste management is one of India's most pressing environmental and public health challenges. The rapid pace of urbanization has led to an overwhelming increase in municipal solid waste, straining infrastructure and leading to overflowing landfills, severe pollution, and the loss of valuable recyclable resources. The core of this issue lies in the lack of effective waste segregation at the source, driven by a gap in public awareness and the absence of user-friendly tools to guide sustainable practices.
 
